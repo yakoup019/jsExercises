@@ -1,0 +1,34 @@
+
+h1 {
+    font-size: 40px;
+}
+
+label {
+    font-size: 25px;
+}
+input {
+    width: 80px;
+    height: 45px;
+}
+
+#preview {
+    width: 330px;
+    height: 330px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:10px;
+    font-size: 25px;
+}
+
+h2 {
+    font-size: 38px;
+}
+
+
+button {
+    font-size: 20px;
+    padding: 5px 12px;
+    cursor: pointer;
+}
